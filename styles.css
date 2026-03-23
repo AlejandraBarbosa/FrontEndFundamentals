@@ -1,0 +1,116 @@
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.6rem;
+    line-height: 2;
+}
+
+h1 {
+    font-size: 5rem;
+    font-family: 'Playfair Display', serif;
+}
+
+h2 {
+    font-size: 4rem;
+    font-family: 'Playfair Display', serif;
+}
+
+h3 {
+    font-size: 4rem;
+    font-family: 'Playfair Display', serif;
+}
+
+/* COLORES TEXTO */
+.negro {
+    color: #000 !important;
+}
+
+.resaltar {
+    color: #037BC0 !important;
+}
+
+/* NAVBAR */
+.navbar-custom {
+    background-color: #dddada;
+}
+
+.nav-link {
+    color: #000;
+    font-size: 1.6rem;
+}
+
+.nav-link:hover {
+    color: #037BC0;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero-img {
+    height: 45rem;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3);
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+/* BOTONES */
+.btn-success {
+    background-color: #8cbc00;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #6d9e00;
+}
+
+/* PRECIO */
+.precio {
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+/* CATEGORÍAS */
+.categoria {
+    overflow: hidden;
+}
+
+.categoria img {
+    transition: transform 0.3s ease;
+}
+
+.categoria:hover img {
+    transform: scale(1.2);
+}
+
+.footer-custom {
+    background-color: #dddada;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero-img {
+        height: 55rem;
+    }
+}
